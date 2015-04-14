@@ -1,1 +1,1 @@
-Go to <http://jbelien.github.io/MapFile-Generator/docs/>
+Go to <http://jbelien.github.io/MapFile-Generator/library/>
