@@ -56,7 +56,7 @@ More info : <http://mapserver.org/mapfile/index.html>
 You can view (in text form) the MapFile in this interface.   
 3 functions (buttons) are available :
 * **Open** : You can open a MapFile which is in the directory defined in the [*setting.ini* file](../Configuration) ;
-* **Save** : You can save the MapFile on the server if the MapFile has previously be opened via **Open** function (button). It will overwrite the original MapFile ;
+* **Save** : You can save the MapFile on the server if the MapFile has previously be opened via **Open** function (button). It will create a .bak file and overwrite the original MapFile ;
 * **Export** : You can export the MapFile to your local disk ;
 
 ## Map
