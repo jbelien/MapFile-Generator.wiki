@@ -3,10 +3,10 @@ If PHP MapScript is not available/enabled, MapFile Generator uses an internal li
 
 Documentation:
 * **PHP MapScript** : go to <http://www.mapserver.org/mapscript/php/phpmapscript.html>
-* **Internal library** : go to <http://jbelien.github.io/MapFile-Generator/library/> (generated with phpDocumentor)
+* **MapFile PHP Library** : go to <http://jbelien.github.io/MapFile-PHP-Library/docs/namespaces/MapFile.html> (generated with phpDocumentor)
 
 # Application
-If MapScript is available and enabled, this application uses MapScript and shows the MapServer version number (x.y.z) as an integer (x\*10000 + y\*100 + z) ; if not, this applications uses internal library to read and write the MapFile.
+If MapScript is available and enabled, this application uses MapScript and shows the MapServer version number (x.y.z) as an integer (x\*10000 + y\*100 + z) ; if not, you have to download [MapFile PHP Library](https://github.com/jbelien/MapFile-PHP-Library) and configure the application to read and write the MapFile.
 
 This application is divided in 3 tabs : Editor, MapFile, and Map.
 ## Editor
