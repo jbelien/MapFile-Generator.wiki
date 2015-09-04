@@ -49,15 +49,18 @@ First, enter a layer name and choose the layer type ; then, you can click on the
       * Width (WIDTH)
       * Symbol (SYMBOL)
       * Size (SIZE)
+      * Pattern (PATTERN)
 
 More info : <http://mapserver.org/mapfile/index.html>
 
 ## MapFile
-You can view (in text form) the MapFile in this interface.   
+You can view/edit (in text form) the MapFile in this interface.   
 3 functions (buttons) are available :
 * **Open** : You can open a MapFile which is in the directory defined in the [*setting.ini* file](../Configuration) ;
+* **Edit** : You can make the MapFile editable in text form ;
 * **Save** : You can save the MapFile on the server if the MapFile has previously be opened via **Open** function (button). It will create a .bak file and overwrite the original MapFile ;
 * **Export** : You can export the MapFile to your local disk ;
 
 ## Map
 You can view the map, the scalebar, and the legend based on the current MapFile. If *MapServer* can't generate the images (if there is an error in the MapFile, for example), the message "Unable to draw the map/scalebar/legend." will be shown.
+There is a link to MapServer internal Viewer (OpenLayers).
