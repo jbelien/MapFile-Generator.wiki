@@ -7,6 +7,7 @@ These are the parameters available :
 * *symbolset* : full path to MapServer symbolset file
 * *font* : default fontname (label, legend, scalebar, ...)
 * *directory* : full path to directory containing .map files
+* *library* : full path to directory containing [MapFile PHP Library](https://github.com/jbelien/MapFile-PHP-Library) (optional)
 
 Example :
 
@@ -15,3 +16,4 @@ Example :
     symbolset = "/usr/lib/cgi-bin/symbols.txt"
     font      = "dejavusans"
     directory = "/var/www/mapserver-data"
+    library   = "/var/www/library/mapfile-php-library"
